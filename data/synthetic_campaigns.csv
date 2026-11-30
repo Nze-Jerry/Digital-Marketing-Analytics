@@ -1,0 +1,121 @@
+date,channel,campaign,impressions,clicks,conversions,spend,attributed_revenue
+2026-04-01,Search,Brand search,2716,136,13,105.22,655.6
+2026-04-01,Social,Awareness,3334,37,2,17.88,94.11
+2026-04-01,Social,Retargeting,1884,36,2,26.49,80.02
+2026-04-01,Search,Generic search,1151,26,2,29.42,68.98
+2026-04-02,Search,Brand search,951,35,4,28.65,119.81
+2026-04-02,Social,Awareness,3421,57,4,33.77,206.43
+2026-04-02,Social,Retargeting,2262,53,5,39.15,186.69
+2026-04-02,Search,Generic search,2797,81,6,88.88,172.91
+2026-04-03,Search,Brand search,1503,86,6,71.63,233.16
+2026-04-03,Social,Awareness,1087,14,1,7.78,26.42
+2026-04-03,Social,Retargeting,788,15,1,9.3,43.56
+2026-04-03,Search,Generic search,2954,80,6,89.0,283.83
+2026-04-04,Search,Brand search,2574,147,17,109.38,561.69
+2026-04-04,Social,Awareness,1238,20,1,11.03,37.88
+2026-04-04,Social,Retargeting,2854,88,11,62.35,503.87
+2026-04-04,Search,Generic search,1933,80,5,74.49,255.26
+2026-04-05,Search,Brand search,1125,45,3,31.41,84.2
+2026-04-05,Social,Awareness,3094,53,3,33.06,85.78
+2026-04-05,Social,Retargeting,2650,81,9,51.04,394.34
+2026-04-05,Search,Generic search,2809,93,5,107.69,242.28
+2026-04-06,Search,Brand search,2551,84,6,66.37,178.2
+2026-04-06,Social,Awareness,653,7,0,3.61,0.0
+2026-04-06,Social,Retargeting,2056,48,5,33.36,175.13
+2026-04-06,Search,Generic search,885,28,2,25.01,50.08
+2026-04-07,Search,Brand search,1110,65,4,50.16,171.14
+2026-04-07,Social,Awareness,2492,31,2,16.71,103.74
+2026-04-07,Social,Retargeting,1501,42,4,24.82,108.12
+2026-04-07,Search,Generic search,1778,67,4,71.29,136.87
+2026-04-08,Search,Brand search,1981,76,9,50.32,253.56
+2026-04-08,Social,Awareness,810,10,0,6.04,0.0
+2026-04-08,Social,Retargeting,1691,50,4,37.52,103.31
+2026-04-08,Search,Generic search,3044,73,5,68.03,172.97
+2026-04-09,Search,Brand search,1119,48,3,36.77,127.09
+2026-04-09,Social,Awareness,1538,21,1,10.31,44.19
+2026-04-09,Social,Retargeting,3312,107,8,74.23,376.4
+2026-04-09,Search,Generic search,2601,98,7,109.86,170.7
+2026-04-10,Search,Brand search,1331,59,4,49.26,107.15
+2026-04-10,Social,Awareness,3240,55,2,33.5,51.69
+2026-04-10,Social,Retargeting,3273,73,8,52.46,303.88
+2026-04-10,Search,Generic search,3479,81,6,95.8,279.34
+2026-04-11,Search,Brand search,2077,68,6,45.5,152.29
+2026-04-11,Social,Awareness,1606,26,1,13.97,34.93
+2026-04-11,Social,Retargeting,696,16,2,10.92,64.76
+2026-04-11,Search,Generic search,2358,94,7,87.01,335.9
+2026-04-12,Search,Brand search,1592,57,4,48.32,139.41
+2026-04-12,Social,Awareness,2707,39,2,22.72,88.29
+2026-04-12,Social,Retargeting,2779,85,9,53.39,454.22
+2026-04-12,Search,Generic search,1651,53,3,57.03,76.06
+2026-04-13,Search,Brand search,2043,92,10,78.06,319.04
+2026-04-13,Social,Awareness,642,7,0,4.24,0.0
+2026-04-13,Social,Retargeting,1005,26,2,17.2,92.05
+2026-04-13,Search,Generic search,1253,45,2,41.55,99.09
+2026-04-14,Search,Brand search,1207,43,5,31.52,247.13
+2026-04-14,Social,Awareness,3373,37,2,18.25,83.51
+2026-04-14,Social,Retargeting,1126,26,3,16.1,72.61
+2026-04-14,Search,Generic search,1771,60,3,55.4,152.39
+2026-04-15,Search,Brand search,1661,61,8,51.47,312.88
+2026-04-15,Social,Awareness,1599,20,1,11.93,27.85
+2026-04-15,Social,Retargeting,3154,80,5,55.91,126.25
+2026-04-15,Search,Generic search,2677,91,6,86.77,205.12
+2026-04-16,Search,Brand search,728,27,3,22.66,113.06
+2026-04-16,Social,Awareness,1094,13,1,7.94,34.25
+2026-04-16,Social,Retargeting,2630,87,10,67.66,270.52
+2026-04-16,Search,Generic search,2388,57,5,62.22,141.14
+2026-04-17,Search,Brand search,2529,143,13,106.89,605.43
+2026-04-17,Social,Awareness,3020,30,2,18.55,75.68
+2026-04-17,Social,Retargeting,1746,37,3,27.26,94.64
+2026-04-17,Search,Generic search,2813,102,5,106.83,181.99
+2026-04-18,Search,Brand search,2223,105,9,75.97,349.33
+2026-04-18,Social,Awareness,1802,26,2,16.31,50.8
+2026-04-18,Social,Retargeting,1627,39,3,25.91,112.02
+2026-04-18,Search,Generic search,2096,81,4,75.98,113.45
+2026-04-19,Search,Brand search,909,31,4,25.17,121.65
+2026-04-19,Social,Awareness,1421,25,1,11.84,48.59
+2026-04-19,Social,Retargeting,1849,34,3,21.36,106.01
+2026-04-19,Search,Generic search,1784,48,2,44.84,103.46
+2026-04-20,Search,Brand search,685,24,2,19.25,60.46
+2026-04-20,Social,Awareness,1476,22,1,12.01,40.49
+2026-04-20,Social,Retargeting,3232,81,7,61.46,340.85
+2026-04-20,Search,Generic search,748,20,1,22.86,29.86
+2026-04-21,Search,Brand search,3215,146,14,99.45,573.64
+2026-04-21,Social,Awareness,2514,45,2,24.38,88.39
+2026-04-21,Social,Retargeting,3493,96,8,69.72,366.91
+2026-04-21,Search,Generic search,1652,58,3,54.71,104.13
+2026-04-22,Search,Brand search,2348,88,8,69.31,198.94
+2026-04-22,Social,Awareness,2376,33,2,20.8,98.45
+2026-04-22,Social,Retargeting,2783,59,5,39.13,205.85
+2026-04-22,Search,Generic search,3410,135,11,144.3,529.29
+2026-04-23,Search,Brand search,1796,77,7,58.92,320.06
+2026-04-23,Social,Awareness,1460,23,1,12.35,39.36
+2026-04-23,Social,Retargeting,1906,64,4,42.35,111.13
+2026-04-23,Search,Generic search,743,24,2,26.03,89.15
+2026-04-24,Search,Brand search,2228,128,15,103.31,516.0
+2026-04-24,Social,Awareness,3144,34,1,20.41,49.38
+2026-04-24,Social,Retargeting,2863,79,5,60.49,221.18
+2026-04-24,Search,Generic search,1375,49,4,45.99,173.48
+2026-04-25,Search,Brand search,1472,61,5,46.11,170.52
+2026-04-25,Social,Awareness,2426,25,1,14.65,33.16
+2026-04-25,Social,Retargeting,2257,69,7,47.21,348.06
+2026-04-25,Search,Generic search,1733,49,4,44.13,185.32
+2026-04-26,Search,Brand search,3238,129,15,93.76,534.85
+2026-04-26,Social,Awareness,2712,41,2,25.37,58.15
+2026-04-26,Social,Retargeting,1993,38,5,26.84,209.09
+2026-04-26,Search,Generic search,2608,96,7,95.22,334.59
+2026-04-27,Search,Brand search,602,31,2,25.69,65.1
+2026-04-27,Social,Awareness,1781,18,1,10.75,47.45
+2026-04-27,Social,Retargeting,2329,75,6,46.47,278.57
+2026-04-27,Search,Generic search,2003,47,4,51.9,180.46
+2026-04-28,Search,Brand search,2053,66,5,53.49,133.82
+2026-04-28,Social,Awareness,2297,26,1,14.3,45.26
+2026-04-28,Social,Retargeting,2421,76,9,48.88,321.63
+2026-04-28,Search,Generic search,3399,132,7,155.23,290.45
+2026-04-29,Search,Brand search,2488,88,9,57.48,265.55
+2026-04-29,Social,Awareness,3245,53,3,32.52,104.59
+2026-04-29,Social,Retargeting,1419,26,3,19.68,112.95
+2026-04-29,Search,Generic search,2016,80,5,72.51,190.78
+2026-04-30,Search,Brand search,1870,61,4,43.26,191.87
+2026-04-30,Social,Awareness,1905,33,2,16.69,61.91
+2026-04-30,Social,Retargeting,3004,67,8,40.62,253.36
+2026-04-30,Search,Generic search,1678,45,3,43.5,97.48
